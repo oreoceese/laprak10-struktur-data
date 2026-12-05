@@ -766,7 +766,7 @@ Pada `main.cpp`, delapan nilai dimasukkan ke tree dengan root 1. Karena `insertN
 ### Output Unguided 1 :
 
 ##### Output 
-![Screenshot Output Unguided 1]()
+![Screenshot Output Unguided 1](unguided1-10.png)
 
 ### 2.
 
@@ -798,7 +798,7 @@ int main() {
 Pada `main2.cpp`, tree dibuat dengan urutan insert yang sama seperti soal 1, lalu program menampilkan hasil in-order beserta kedalaman, jumlah node, dan total info. Hasilnya kedalaman 5, jumlah node 7, dan total 28 (1+2+3+4+5+6+7). Kedalaman bernilai 5 karena lintasan terpanjang (1, 2, 6, 4, 5) melewati lima node dan dihitung mulai dari `start = 0`.
 
 ##### Output 
-![Screenshot Output Unguided 2]()
+![Screenshot Output Unguided 2](unguided2-10.png)
 
 ### 3.
 
@@ -835,7 +835,7 @@ int main() {
 Pada `main3.cpp`, node dimasukkan dengan urutan 6, 4, 7, 2, 5, 1, 3 agar bentuk tree sama dengan Gambar 10-18 (root 6, anak kiri 4, anak kanan 7, dan seterusnya). Program lalu mencetak tree dengan tiga jenis traversal. Hasil pre-order adalah `6 - 4 - 2 - 1 - 3 - 5 - 7 -`, in-order adalah `1 - 2 - 3 - 4 - 5 - 6 - 7 -`, dan post-order adalah `1 - 3 - 2 - 5 - 4 - 7 - 6 -`.
 
 ##### Output 
-![Screenshot Output Unguided 3]()
+![Screenshot Output Unguided 3](unguided3-10.png)
 
 ## Kesimpulan
 Dari praktikum modul 10 dapat disimpulkan bahwa Binary Search Tree adalah struktur data yang menyimpan data secara hierarkis dengan aturan nilai kiri lebih kecil dan nilai kanan lebih besar dari node induknya, sehingga data tersimpan dalam keadaan terurut dan mudah dicari. Operasi pada BST seperti insert, search, delete, dan traversal dapat diimplementasikan dengan linked list dan secara rekursif, karena setiap subtree memiliki struktur yang sama dengan tree utamanya.
