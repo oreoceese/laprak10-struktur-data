@@ -116,7 +116,8 @@ void deleteTree(BinTree &tree);
 int size(BinTree tree);
 int height(BinTree tree);
 #endif
-```File `bst.h` mendefinisikan struct `BST` yang berisi data `angka` serta pointer `left` dan `right`. Tipe `node` adalah pointer ke struct tersebut, dan `BinTree` adalah alias dari `node` sebagai penanda root tree. File ini juga mendeklarasikan seluruh operasi BST, mulai dari pembuatan dan pengecekan tree, insert, search, traversal, delete, sampai penghitungan size dan height.
+```
+File `bst.h` mendefinisikan struct `BST` yang berisi data `angka` serta pointer `left` dan `right`. Tipe `node` adalah pointer ke struct tersebut, dan `BinTree` adalah alias dari `node` sebagai penanda root tree. File ini juga mendeklarasikan seluruh operasi BST, mulai dari pembuatan dan pengecekan tree, insert, search, traversal, delete, sampai penghitungan size dan height.
 
 ### 2. bst.cpp
 
@@ -125,7 +126,6 @@ int height(BinTree tree);
 #include <iostream>
 
 using namespace std;
-// NOTE : parameter tree disini maksudnya merujuk ke node; baik itu node root atau node lain dari tree
 
 bool isEmpty(BinTree tree)
 {
@@ -422,6 +422,7 @@ int height(BinTree tree)
     cout << endl;
 }
 ```
+
 Fungsi `isEmpty` mengecek apakah tree kosong, `createTree` mengosongkan tree, `alokasi` membuat node baru, dan `dealokasi` menghapus node dari memori. Fungsi `insertNode` memasukkan node secara rekursif ke kiri jika nilainya lebih kecil dan ke kanan jika lebih besar, sedangkan nilai yang sama diabaikan.
 
 Fungsi `searchByData` menelusuri tree secara iteratif. Jika data ditemukan, fungsi menampilkan parent, sibling, dan child kiri serta kanan dari node tersebut. Fungsi `preOrder`, `inOrder`, dan `postOrder` menelusuri tree secara rekursif dengan urutan kunjungan yang berbeda.
